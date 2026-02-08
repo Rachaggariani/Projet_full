@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Racha Ghariani | Portfolio</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HAMBURGER -->
+<button class="menu-btn" onclick="openMenu()">☰</button>
+
+<!-- DRAWER -->
+<div class="drawer" id="drawer">
+  <button class="close-btn" onclick="closeMenu()">✕</button>
+<div class="lang-switch">
+  <button onclick="setLang('en')" class="flag-btn">
+    <img src="https://flagcdn.com/16x12/gb.png" alt="EN" /> 
+  </button>
+  <button onclick="setLang('fr')" class="flag-btn">
+    <img src="https://flagcdn.com/16x12/fr.png" alt="FR" /> 
+  </button>
+  <button onclick="setLang('it')" class="flag-btn">
+    <img src="https://flagcdn.com/16x12/it.png" alt="IT" /> 
+  </button>
+</div>
+  <!-- Theme Toggle Button -->
+ <div class="theme-toggle">
+  <button id="theme-toggle-btn" onclick="toggleTheme()" aria-label="Changer le thème">
+    <div class="icon-container">
+      <i class="fa-solid fa-sun sun-icon"></i>
+      <i class="fa-solid fa-moon moon-icon"></i>
+    </div>
+  </button>
+</div>
+<nav>
+<a href="#home" onclick="closeMenu()">
+  <i class="fa-solid fa-house"></i>
+  <span data-i18n="home"></span>
+</a>
+
+  <a href="#about" onclick="closeMenu()">
+    <i class="fa-solid fa-user"></i>
+     <span data-i18n="about"></span>
+  </a>
+
+  <a href="#projects" onclick="closeMenu()">
+    <i class="fa-solid fa-folder-open"></i>
+    <span data-i18n="projects"></span>
+  </a>
+
+  <a href="#education" onclick="closeMenu()">
+    <i class="fa-solid fa-graduation-cap"></i>
+    <span data-i18n="education"></span>
+  </a>
+
+  <a href="#contact" onclick="closeMenu()">
+    <i class="fa-solid fa-envelope"></i>
+    <span data-i18n="contact"></span>
+  </a>
+</nav>
+
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="avatar">
+  <img src="racha.jpg" alt="Racha" style="object-fit: cover; object-position: center 1%;">
+</div>
+
+  <h1>
+    Racha <span>Ghariani</span>
+  </h1>
+
+ <p class="subtitle" data-i18n="subtitle"></p>
+
+
+  <div class="actions">
+   <a href="#contact" class="btn primary" data-i18n="btnContact"></a>
+<a href="#projects" class="btn outline" data-i18n="btnProjects"></a>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" style="min-height:100vh; padding:80px;">
+<h2 data-i18n="about"></h2>
+<br></br>
+<p data-i18n="aboutText"></p>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" style="min-height:100vh; padding:80px;">
+  <h2 data-i18n="projects"></h2>
+  <br></br>
+  <p data-i18n="projectsText" style="text-align: justify;"></p>
+<br></br>
+  <div class="projects-container">
+    <!-- Card 1 -->
+<div class="project-card card animate">
+  <!-- COUVERTURE DU LIVRE -->
+  <div class="book-cover">
+    <div class="cover-front">
+      <div class="cover-content">
+        <h3 class="cover-title">Projet 1</h3>
+        <p class="cover-subtitle">Réalisation d'une application web de gestion de stock</p>
+      </div>
+      <div class="cover-footer">
+        <span class="cover-action">Ouvrir le livre</span>
+      </div>
+    </div>
+    <div class="cover-back"></div>
+  </div>
+
+  <!-- LIVRE INTERNE -->
+  <div class="book-inside">
+    <div class="book-pages">
+      <!-- PAGE 1 -->
+      <div class="page page-1 active">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 1</h4>
+              <div class="page-number">1</div>
+            </div>
+            <div class="page-body">
+              <p>Takolor est le laboratoire de recherche et développement de la
+société SoWhen?.</p>
+              <p>Elle est spécialisé dans le développement des
+nouvelles technologies de l’image (IoT, machine Learning, IA, AR,
+VR, appli web…).</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 1</h4>
+              <div class="page-number">1</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 1.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 2 -->
+      <div class="page page-2">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 2</h4>
+              <div class="page-number">2</div>
+            </div>
+            <div class="page-body">
+              <p>Environnement techniques :</p>
+              <ul>
+                <li>Technologie: Angular , ExpressJs , NodeJs</li>
+                <li>Base de données: MongoDB</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 2</h4>
+              <div class="page-number">2</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 2.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 3 -->
+      <div class="page page-3">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 3</h4>
+              <div class="page-number">3</div>
+            </div>
+            <div class="page-body">
+              <p>Stage D'été </p>
+              <p>Juillet 2022 - Août 2022</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 3</h4>
+              <div class="page-number">3</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 3.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 4 (dernière page) -->
+      <div class="page page-4">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Fin</h4>
+              <div class="page-number">4</div>
+            </div>
+            <div class="page-body">
+              <p>Merci d'avoir consulté ce projet !</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 4</h4>
+              <div class="page-number">4</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la dernière page.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  <!-- NAVIGATION SIMPLE -->
+    <div class="book-controls">
+      <button class="prev-page-btn" disabled>
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <div class="page-indicator">
+        <span class="current-page">1</span>/<span class="total-pages">4</span>
+      </div>
+      <button class="next-page-btn">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</div>
+    <!-- Card 2 -->
+   
+   <div class="project-card card animate">
+  <!-- COUVERTURE DU LIVRE -->
+  <div class="book-cover">
+    <div class="cover-front">
+      <div class="cover-content">
+        <h3 class="cover-title">Projet 2</h3>
+        <p class="cover-subtitle">Réalisation d'une application ERP de gestion de
+distribution</p>
+      </div>
+      <div class="cover-footer">
+        <span class="cover-action">Ouvrir le livre</span>
+      </div>
+    </div>
+    <div class="cover-back"></div>
+  </div>
+
+  <!-- LIVRE INTERNE -->
+  <div class="book-inside">
+    <div class="book-pages">
+      <!-- PAGE 1 -->
+      <div class="page page-1 active">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 1</h4>
+              <div class="page-number">1</div>
+            </div>
+            <div class="page-body">
+              <p>CLEDISS est une société spécialisé dans le développement des
+applications web et mobile</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 1</h4>
+              <div class="page-number">1</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 1.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 2 -->
+      <div class="page page-2">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 2</h4>
+              <div class="page-number">2</div>
+            </div>
+            <div class="page-body">
+              <p>Environnement techniques :</p>
+              <ul>
+                <li>Technologie: React redux , ExpressJs , NodeJs,JWT</li>
+                <li>Base de données: Mysql</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 2</h4>
+              <div class="page-number">2</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 2.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 3 -->
+      <div class="page page-3">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 3</h4>
+              <div class="page-number">3</div>
+            </div>
+            <div class="page-body">
+              <p>Stage PFE</p>
+              <p>Janvier 2023 - Mai 2023</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 3</h4>
+              <div class="page-number">3</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 3.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 4 (dernière page) -->
+      <div class="page page-4">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Fin</h4>
+              <div class="page-number">4</div>
+            </div>
+            <div class="page-body">
+              <p>Merci d'avoir consulté ce projet !</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 4</h4>
+              <div class="page-number">4</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la dernière page.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  <!-- NAVIGATION SIMPLE -->
+    <div class="book-controls">
+      <button class="prev-page-btn" disabled>
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <div class="page-indicator">
+        <span class="current-page">1</span>/<span class="total-pages">4</span>
+      </div>
+      <button class="next-page-btn">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+    <!-- Card 3 -->
+  <div class="project-card card animate">
+  <!-- COUVERTURE DU LIVRE -->
+  <div class="book-cover">
+    <div class="cover-front">
+      <div class="cover-content">
+        <h3 class="cover-title">Projet 3</h3>
+        <p class="cover-subtitle">Application gestion des hotels</p>
+      </div>
+      <div class="cover-footer">
+        <span class="cover-action">Ouvrir le livre</span>
+      </div>
+    </div>
+    <div class="cover-back"></div>
+  </div>
+
+  <!-- LIVRE INTERNE -->
+  <div class="book-inside">
+    <div class="book-pages">
+      <!-- PAGE 1 -->
+      <div class="page page-1 active">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 1</h4>
+              <div class="page-number">1</div>
+            </div>
+            <div class="page-body">
+              <p>Porojjdjkdskjcdjkckjds</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 1</h4>
+              <div class="page-number">1</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 1.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 2 -->
+      <div class="page page-2">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 2</h4>
+              <div class="page-number">2</div>
+            </div>
+            <div class="page-body">
+              <p>Contenu de la page 2. Plus d'informations techniques.</p>
+              <ul>
+                <li>Technologie: Angular , Spring boot et JWT </li>
+                <li>Base de données: Mysql</li>
+                <li>Hébergement: NGINX</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 2</h4>
+              <div class="page-number">2</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 2.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 3 -->
+      <div class="page page-3">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 3</h4>
+              <div class="page-number">3</div>
+            </div>
+            <div class="page-body">
+              <p>Université sesame </p>
+              <p>Avril 2025 - Juin 2025</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 3</h4>
+              <div class="page-number">3</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 3.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 4 (dernière page) -->
+      <div class="page page-4">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Fin</h4>
+              <div class="page-number">4</div>
+            </div>
+            <div class="page-body">
+              <p>Merci d'avoir consulté ce projet !</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 4</h4>
+              <div class="page-number">4</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la dernière page.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  <!-- NAVIGATION SIMPLE -->
+    <div class="book-controls">
+      <button class="prev-page-btn" disabled>
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <div class="page-indicator">
+        <span class="current-page">1</span>/<span class="total-pages">4</span>
+      </div>
+      <button class="next-page-btn">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+    <!-- Card 4 -->
+  
+  <div class="project-card card animate">
+  <!-- COUVERTURE DU LIVRE -->
+  <div class="book-cover">
+    <div class="cover-front">
+      <div class="cover-content">
+        <h3 class="cover-title">Projet 4</h3>
+        <p class="cover-subtitle">Site Web E-commerce</p>
+      </div>
+      <div class="cover-footer">
+        <span class="cover-action">Ouvrir le livre</span>
+      </div>
+    </div>
+    <div class="cover-back"></div>
+  </div>
+
+  <!-- LIVRE INTERNE -->
+  <div class="book-inside">
+    <div class="book-pages">
+      <!-- PAGE 1 -->
+      <div class="page page-1 active">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 1</h4>
+              <div class="page-number">1</div>
+            </div>
+            <div class="page-body">
+              <p>Site permet de faire les shopings </p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 1</h4>
+              <div class="page-number">1</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 1.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 2 -->
+      <div class="page page-2">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 2</h4>
+              <div class="page-number">2</div>
+            </div>
+            <div class="page-body">
+              <p>Contenu de la page 2. Plus d'informations techniques.</p>
+              <ul>
+                <li>Technologie: Angular , spring boot , jwt , Docker , jenkins et kubernetes </li>
+                <li>Base de données: Mysql</li>
+                <li>Hébergement: NGINX</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 2</h4>
+              <div class="page-number">2</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 2.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 3 -->
+      <div class="page page-3">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 3</h4>
+              <div class="page-number">3</div>
+            </div>
+            <div class="page-body">
+              <p>..........-.............</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 3</h4>
+              <div class="page-number">3</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 3.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 4 (dernière page) -->
+      <div class="page page-4">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Fin</h4>
+              <div class="page-number">4</div>
+            </div>
+            <div class="page-body">
+              <p>Merci d'avoir consulté ce projet !</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 4</h4>
+              <div class="page-number">4</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la dernière page.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  <!-- NAVIGATION SIMPLE -->
+    <div class="book-controls">
+      <button class="prev-page-btn" disabled>
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <div class="page-indicator">
+        <span class="current-page">1</span>/<span class="total-pages">4</span>
+      </div>
+      <button class="next-page-btn">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</div>
+    <!-- Card 5 -->
+  <div class="project-card card animate">
+  <!-- COUVERTURE DU LIVRE -->
+  <div class="book-cover">
+    <div class="cover-front">
+      <div class="cover-content">
+        <h3 class="cover-title">Projet 5</h3>
+        <p class="cover-subtitle">Application WEB CDL</p>
+      </div>
+      <div class="cover-footer">
+        <span class="cover-action">Ouvrir le livre</span>
+      </div>
+    </div>
+    <div class="cover-back"></div>
+  </div>
+
+  <!-- LIVRE INTERNE -->
+  <div class="book-inside">
+    <div class="book-pages">
+      <!-- PAGE 1 -->
+      <div class="page page-1 active">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 1</h4>
+              <div class="page-number">1</div>
+            </div>
+            <div class="page-body">
+              <p>Réalisation d'une application web CDL qui consiste à classifier les clients selons les critéres de calcul de risques.</p>
+              <p>Ce projet réaliser pour deux zones UEMOA qui a la filiale CDS et CEMAC et qui a les deux filiales SCB et CDCO.</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 1</h4>
+              <div class="page-number">1</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 1.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 2 -->
+      <div class="page page-2">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 2</h4>
+              <div class="page-number">2</div>
+            </div>
+            <div class="page-body">
+              <p>Environnement techniques :</p>
+              <ul>
+                <li>Technologie: JSF</li>
+                <li>Base de données: ORACLE</li>
+                <li>Hébergement: SERVEUR JBOSS red hate</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 2</h4>
+              <div class="page-number">2</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 2.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 3 -->
+      <div class="page page-3">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 3</h4>
+              <div class="page-number">3</div>
+            </div>
+            <div class="page-body">
+              <p>GTI : Génerale tunisienne de l'informatique</p>
+              <p>octobre 2023 - Aujord'hui</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 3</h4>
+              <div class="page-number">3</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 3.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 4 (dernière page) -->
+      <div class="page page-4">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Fin</h4>
+              <div class="page-number">4</div>
+            </div>
+            <div class="page-body">
+              <p>Merci d'avoir consulté ce projet !</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 4</h4>
+              <div class="page-number">4</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la dernière page.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  <!-- NAVIGATION SIMPLE -->
+    <div class="book-controls">
+      <button class="prev-page-btn" disabled>
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <div class="page-indicator">
+        <span class="current-page">1</span>/<span class="total-pages">4</span>
+      </div>
+      <button class="next-page-btn">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</div>
+    <!-- Card 6 -->
+    <div class="project-card card animate">
+  <!-- COUVERTURE DU LIVRE -->
+  <div class="book-cover">
+    <div class="cover-front">
+      <div class="cover-content">
+        <h3 class="cover-title">Projet 1</h3>
+        <p class="cover-subtitle">Web App</p>
+      </div>
+      <div class="cover-footer">
+        <span class="cover-action">Ouvrir le livre</span>
+      </div>
+    </div>
+    <div class="cover-back"></div>
+  </div>
+
+  <!-- LIVRE INTERNE -->
+  <div class="book-inside">
+    <div class="book-pages">
+      <!-- PAGE 1 -->
+      <div class="page page-1 active">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 1</h4>
+              <div class="page-number">1</div>
+            </div>
+            <div class="page-body">
+              <p>Contenu de la page 1. Voici les détails de mon projet web.</p>
+              <p>Cette page montre les fonctionnalités principales.</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 1</h4>
+              <div class="page-number">1</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 1.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 2 -->
+      <div class="page page-2">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 2</h4>
+              <div class="page-number">2</div>
+            </div>
+            <div class="page-body">
+              <p>Contenu de la page 2. Plus d'informations techniques.</p>
+              <ul>
+                <li>Technologie: React</li>
+                <li>Base de données: MongoDB</li>
+                <li>Hébergement: AWS</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 2</h4>
+              <div class="page-number">2</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 2.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 3 -->
+      <div class="page page-3">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Page 3</h4>
+              <div class="page-number">3</div>
+            </div>
+            <div class="page-body">
+              <p>Contenu de la page 3. Détails de mise en œuvre.</p>
+              <p>Ce projet a été développé en 3 mois avec une équipe de 2 personnes.</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 3</h4>
+              <div class="page-number">3</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la page 3.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- PAGE 4 (dernière page) -->
+      <div class="page page-4">
+        <div class="page-front">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Fin</h4>
+              <div class="page-number">4</div>
+            </div>
+            <div class="page-body">
+              <p>Merci d'avoir consulté ce projet !</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-back">
+          <div class="page-content">
+            <div class="page-header">
+              <h4>Arrière Page 4</h4>
+              <div class="page-number">4</div>
+            </div>
+            <div class="page-body">
+              <p>Ceci est l'arrière de la dernière page.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  <!-- NAVIGATION SIMPLE -->
+    <div class="book-controls">
+      <button class="prev-page-btn" disabled>
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <div class="page-indicator">
+        <span class="current-page">1</span>/<span class="total-pages">4</span>
+      </div>
+      <button class="next-page-btn">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2>Éducation & Certification</h2>
+    <h3 style="margin-bottom: 29px;">Parcours universitaire</h3>
+  <div class="timeline">
+     <div class="timeline-item">
+      <span class="dot"></span>
+      <div class="content">
+        <h3>Cycle ingénieur en informatique</h3>
+        <p style="display: flex;justify-content: space-between;">
+          Université Sesame <span class="school"></span>
+          <span class="date">Juin 2020</span>
+        </p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <span class="dot"></span>
+      <div class="content">
+        <h3>Licence en informatique et multimédia</h3>
+        <p style="display: flex;justify-content: space-between;">
+          Université Sesame <span class="school"></span>
+          <span class="date">Juin 2020</span>
+        </p>
+      </div>
+    </div>
+  
+    <div class="timeline-item">
+      <span class="dot"></span>
+      <div class="content">
+        <h3>Baccalauréat en Mathématique</h3>
+        <p style="display: flex;justify-content: space-between;">
+          Lycée Ennasr <span class="school"></span>
+          <span class="date">Juin 2020</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+ <h3 style="margin-bottom: 29px;">Formation</h3>
+
+   <div class="timeline">
+ 
+     <div class="timeline-item">
+      <span class="dot"></span>
+      <div class="content">
+        <h3>Formation Angular/Spring Boot</h3>
+        <p style="display: flex;justify-content: space-between;">
+          SIP-Academy <span class="school"></span>
+          <span class="date">Juin 2020</span>
+        </p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <span class="dot"></span>
+      <div class="content">
+        <h3>Formation en JEE</h3>
+        <p style="display: flex;justify-content: space-between;">
+          CIFOP  <span class="school"></span>
+          <span class="date">Juin 2020</span>
+        </p>
+      </div>
+    </div>
+  
+    <div class="timeline-item">
+      <span class="dot"></span>
+      <div class="content">
+        <h3>Formation  en full stack JS </h3>
+        <p style="display: flex;justify-content: space-between;">
+         GomyCode <span class="school"></span>
+          <span class="date">Mai 2022 - octobre 2022</span>
+        </p>
+      </div>
+    </div>
+  </div>
+  <h3 style="margin-bottom: 29px;">Certification</h3>
+
+   <div class="timeline">
+    
+    <div class="timeline-item">
+      <span class="dot"></span>
+      <div class="content">
+        <h3>Certification OCA </h3>
+        <p style="display: flex;justify-content: space-between;">
+          SIP-Academy <span class="school"></span>
+          <span class="date">Juin 2020</span>
+        </p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <span class="dot"></span>
+      <div class="content">
+        <h3>Certification en cloud computing</h3>
+        <p style="display: flex;justify-content: space-between;">
+          SIP-Academy <span class="school"></span>
+          <span class="date">Juin 2020</span>
+        </p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <span class="dot"></span>
+      <div class="content">
+        <h3>Certification en ITS Base de donnée </h3>
+        <p style="display: flex;justify-content: space-between;">
+          SIP-Academy <span class="school"></span>
+          <span class="date">Juin 2020</span>
+        </p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <span class="dot"></span>
+      <div class="content">
+        <h3> Certifiante en full stack JS </h3>
+        <p style="display: flex;justify-content: space-between;">
+         GomyCode <span class="school"></span>
+          <span class="date">Mai 2022 - octobre 2022</span>
+        </p>
+      </div>
+    </div>
+  </div>
+   <button class="star-button" id="magicButton">
+            <span>UPLOAD CV</span>
+            <div class="stars-container" id="starsContainer">
+                <!-- Les étoiles seront générées par JavaScript -->
+            </div>
+        </button>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" style="min-height:100vh; padding:80px; text-align:center;">
+  <h2  data-i18n="contact" style="font-family:'Playfair Display', serif; font-size:42px;">
+    
+  </h2>
+
+  
+   <p data-i18n="contactText"style="color:var(--text-muted); margin:15px 0 40px;"></p>
+  
+
+  <form class="contact-form">
+<input type="text" data-i18n-placeholder="name" required>
+<input type="email" data-i18n-placeholder="email" required>
+<textarea rows="5" data-i18n-placeholder="message" required></textarea>
+
+ <button type="submit" class="btn primary" data-i18n="send"></button>
+
+  </form>
+</section>
+<!-- FOOTER -->
+<footer class="footer">
+ <p data-i18n="footer"></p>
+
+
+  <div class="footer-socials">
+    <a href="+216 20 933 039" aria-label="Phone">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+     <a href="rashaghariani@gmail.com" aria-label="Email">
+      <i class="fa-solid fa-envelope"></i>
+    </a>
+    <a href="https://tn.linkedin.com/in/ghariani-racha-567a28233/en?trk=people-guest_people_search-card" aria-label="LinkedIn">
+      <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+    <a href="https://github.com/Rachaggariani" aria-label="GitHub">
+      <i class="fa-brands fa-github"></i>
+    </a>
+   
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

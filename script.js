@@ -12,6 +12,7 @@ const translations = {
     about: "About",
     projects: "Projects",
     education: "Education",
+    competence_Technique:"Technical Skills",
     contact: "Contact",
     subtitle: "I’m a Software Engineer",
     btnContact: "Get In Touch",
@@ -33,6 +34,7 @@ const translations = {
     about: "À propos",
     projects: "Projets",
     education: "Éducation",
+    competence_Technique:"Compétence technique",
     contact: "Contact",
     subtitle: "Je suis ingénieure logiciel",
     btnContact: "Me contacter",
@@ -54,6 +56,7 @@ const translations = {
     about: "Chi sono",
     projects: "Progetti",
     education: "Formazione",
+    competence_Technique:"Competenze Tecniche",
     contact: "Contatto",
     subtitle: "Sono un’ingegnera software",
     btnContact: "Contattami",
@@ -295,8 +298,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 // new Audio('https://assets.mixkit.co/sfx/preview/mixkit-magic-sparkles-300.mp3').play().catch(e => console.log("Audio non autorisé"));
             });
         });
-        /*Script mode sombre et mode claire */
-        // Fonction pour basculer le thème
+      /*Script mode sombre et mode claire */
+   /*     // Fonction pour basculer le thème
 function toggleTheme() {
   const body = document.body;
   const btn = document.getElementById('theme-toggle-btn');
@@ -335,6 +338,40 @@ window.addEventListener('DOMContentLoaded', () => {
     sunIcon.style.display = 'none';
     moonIcon.style.display = 'inline-block';
   }
+});*/
+// Fonction pour basculer le thème avec animation
+function toggleTheme() {
+  const button = document.getElementById('theme-toggle-btn');
+  const body = document.body;
+  
+  // Ajouter l'animation de rotation
+  button.classList.add('rotating');
+  
+  // Changer le thème après un petit délai (pour voir la rotation)
+  setTimeout(() => {
+    body.classList.toggle('dark-mode');
+    
+    // Sauvegarder la préférence
+    if (body.classList.contains('dark-mode')) {
+      localStorage.setItem('theme', 'dark');
+    } else {
+      localStorage.setItem('theme', 'light');
+    }
+  }, 150); // Délai plus court pour commencer la rotation avant le changement
+  
+  // Retirer l'animation après 500ms
+  setTimeout(() => {
+    button.classList.remove('rotating');
+  }, 500);
+}
+
+// Vérifier le thème sauvegardé au chargement
+document.addEventListener('DOMContentLoaded', function() {
+  const savedTheme = localStorage.getItem('theme');
+  
+  if (savedTheme === 'dark') {
+    document.body.classList.add('dark-mode');
+  }
 });
 /* SCRIPT Upload CV*/
 function createStars() {
@@ -361,8 +398,8 @@ function createStars() {
 // Fonction pour télécharger le CV (version locale)
 function downloadCV() {
     // IMPORTANT: Le fichier doit être dans le même dossier que votre HTML
-    const cvUrl = 'cv.pdf';
-    const fileName = 'CV_RACHA.pdf'; // Nom personnalisé pour le téléchargement
+    const cvUrl = 'Racha Ghariani.pdf';
+    const fileName = 'CV_Racha_Ghariani.pdf'; // Nom personnalisé pour le téléchargement
     
     const link = document.createElement('a');
     link.href = cvUrl;
@@ -403,3 +440,189 @@ document.addEventListener('DOMContentLoaded', function() {
     const button = document.getElementById('magicButton');
     button.addEventListener('click', handleButtonClick);
 });
+/*Script partie competence technique */
+  const box = document.getElementById('angularBox');
+
+  box.addEventListener('click', () => {
+    // Ajoute l'animation shine
+    box.classList.add('shine');
+    box.classList.add('show-text');
+
+    // Supprime l'animation après sa fin pour pouvoir recliquer
+    setTimeout(() => {
+      box.classList.remove('shine');
+    }, 800);
+  });
+/*
+ // Attendre que le DOM soit chargé
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('contact-form');
+    const notificationContainer = document.getElementById('notificationContainer');
+    
+    // Remplacer 'votre-id' par votre vrai ID Formspree
+    const FORMSPREE_URL = 'https://formspree.io/f/mjgedezk';
+    
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        // Désactiver le bouton pendant l'envoi
+        const submitBtn = form.querySelector('button[type="submit"]');
+        const originalText = submitBtn.innerHTML;
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = 'Envoi en cours...';
+        
+        // Récupérer les données du formulaire
+        const formData = new FormData(form);
+        
+        try {
+            const response = await fetch(FORMSPREE_URL, {
+                method: 'POST',
+                body: formData,
+                headers: { 
+                    'Accept': 'application/json' 
+                }
+            });
+            
+            if (response.ok) {
+                // Notification de succès
+                showNotification('✅ Succès', 'Message envoyé avec succès !', 'success');
+                form.reset(); // Réinitialiser le formulaire
+            } else {
+                // Notification d'erreur
+                showNotification('❌ Erreur', 'Une erreur est survenue lors de l\'envoi.', 'error');
+            }
+        } catch (error) {
+            console.error('Erreur:', error);
+            showNotification('❌ Erreur', 'Problème de connexion. Vérifiez votre réseau.', 'error');
+        } finally {
+            // Réactiver le bouton
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalText;
+        }
+    });
+    
+    // Fonction pour afficher les notifications
+    function showNotification(title, message, type = 'info') {
+        const notification = document.createElement('div');
+        notification.className = `notification ${type}`;
+        
+        // Styles pour la notification
+        notification.style.cssText = `
+            background: white;
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin-bottom: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 300px;
+            animation: slideIn 0.3s ease;
+            border-left: 4px solid ${type === 'success' ? '#10b981' : type === 'error' ? '#ef4444' : '#3b82f6'};
+        `;
+        
+        // Icône selon le type
+        const icon = type === 'success' ? '✓' : type === 'error' ? '✗' : 'ℹ';
+        
+        notification.innerHTML = `
+            <div style="
+                width: 30px;
+                height: 30px;
+                border-radius: 50%;
+                background: ${type === 'success' ? '#10b981' : type === 'error' ? '#ef4444' : '#3b82f6'};
+                color: white;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: bold;
+            ">${icon}</div>
+            <div style="flex:1">
+                <div style="font-weight:600; margin-bottom:4px;">${title}</div>
+                <div style="color:#666; font-size:14px;">${message}</div>
+            </div>
+            <button onclick="this.parentElement.remove()" style="
+                background: none;
+                border: none;
+                color: #999;
+                cursor: pointer;
+                font-size: 18px;
+                padding: 0 5px;
+            ">×</button>
+        `;
+        
+        notificationContainer.appendChild(notification);
+        
+        // Auto-suppression après 5 secondes
+        setTimeout(() => {
+            notification.style.animation = 'fadeOut 0.3s ease';
+            setTimeout(() => notification.remove(), 300);
+        }, 5000);
+    }
+    
+    // Ajouter les animations CSS
+    const style = document.createElement('style');
+    style.textContent = `
+        @keyframes slideIn {
+            from {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+        
+        @keyframes fadeOut {
+            to {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+        }
+    `;
+    document.head.appendChild(style);
+});
+*/
+/*// Attendre que le DOM soit chargé
+document.getElementById('contact-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = e.target.querySelector('button');
+    const original = btn.textContent;
+    
+    btn.textContent = 'Envoi...';
+    btn.disabled = true;
+    
+    try {
+        const response = await fetch('https://formspree.io/f/mjgedezk', {
+            method: 'POST',
+            body: new FormData(e.target),
+            headers: { 'Accept': 'application/json' }
+        });
+        
+        if (response.ok) {
+            alert('✅ Message envoyé !');
+            e.target.reset();
+        } else {
+            alert('❌ Erreur...');
+        }
+    } catch (error) {
+        alert('❌ Erreur réseau');
+    }
+    
+    btn.textContent = original;
+    btn.disabled = false;
+});
+// Fonction pour initialiser le formulaire
+function initContactForm() {
+    const form = document.getElementById('contact-form');
+    
+    if (form) {
+        // Éviter d'ajouter plusieurs fois le même événement
+        form.removeEventListener('submit', handleSubmit);
+        form.addEventListener('submit', handleSubmit);
+        console.log('✅ Formulaire de contact prêt');
+        return true;
+    }
+    return false;
+}
+*/

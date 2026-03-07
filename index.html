@@ -6,6 +6,7 @@
   <title>Racha Ghariani | Portfolio</title>
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <link
   rel="stylesheet"
   href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
@@ -14,10 +15,22 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div style="display: flex;justify-content: space-between;">
 
+<div>
 <!-- HAMBURGER -->
 <button class="menu-btn" onclick="openMenu()">☰</button>
+</div>
 
+ <div>
+  <button id="theme-toggle-btn" onclick="toggleTheme()" aria-label="Changer le thème">
+    <div >
+      <i class="bi bi-brightness-high"></i>
+      <i class="fa-solid fa-moon moon-icon"></i>
+    </div>
+  </button>
+</div>
+</div>
 <!-- DRAWER -->
 <div class="drawer" id="drawer">
   <button class="close-btn" onclick="closeMenu()">✕</button>
@@ -33,13 +46,8 @@
   </button>
 </div>
   <!-- Theme Toggle Button -->
- <div class="theme-toggle">
-  <button id="theme-toggle-btn" onclick="toggleTheme()" aria-label="Changer le thème">
-    <div class="icon-container">
-      <i class="fa-solid fa-sun sun-icon"></i>
-      <i class="fa-solid fa-moon moon-icon"></i>
-    </div>
-  </button>
+ <div >
+
 </div>
 <nav>
 <a href="#home" onclick="closeMenu()">
@@ -56,7 +64,10 @@
     <i class="fa-solid fa-folder-open"></i>
     <span data-i18n="projects"></span>
   </a>
-
+  <a href="#competenceTechnique" onclick="closeMenu()">
+<i class="fa-solid fa-gears "></i>
+    <span data-i18n="competence_Technique"></span>
+  </a>
   <a href="#education" onclick="closeMenu()">
     <i class="fa-solid fa-graduation-cap"></i>
     <span data-i18n="education"></span>
@@ -72,6 +83,7 @@
 
 <!-- HERO -->
 <section class="hero" id="home">
+
 <div class="avatar">
   <img src="racha.jpg" alt="Racha" style="object-fit: cover; object-position: center 1%;">
 </div>
@@ -982,6 +994,97 @@ applications web et mobile</p>
   </div>
 </section>
 
+<!-- competences Techniques -->
+<section id="competenceTechnique">
+  <h2>Compétences Techniques</h2>
+<h4 class="sousTitreCompTech">Frameworks</h4>
+<div class="box-competencetech">
+  <div class="empty-box">
+    <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="Angular Logo">
+    <div class="box-text-angular">Angular</div>
+  </div>
+  <div class="empty-box">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JS Logo" >
+    <div class="box-text-JS">JavaScript</div>
+  </div>
+    <div class="empty-box">
+    <img src="data:image/png;base64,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" alt="JS Logo">
+    <div class="box-text-ts">TypeScript</div>
+  </div>
+  <div class="empty-box">
+    <img src="https://logo.svgcdn.com/d/nodejs-original.png" alt="Node.js Logo">
+    <div class="box-text-nd">Node.js</div>
+  </div>
+  <div class="empty-box">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/47/React.svg" alt="React Logo">
+    <div class="box-text-react">React</div>
+  </div>
+</div>
+<h4  class="sousTitreCompTech">Langage</h4>
+<div class="box-competencetech">
+  <div class="empty-box">
+    <img src="https://play-lh.googleusercontent.com/K9Jf-N8RWHDw2IZSY_vjSfIVm2X6jGN9riRIAK9nl_BgJxpYK2VQWQl-yPlCtBUTNasw" alt="Spring Boot Logo">
+    <div class="box-text-springbt">Spring Boot</div>
+  </div>
+  <div class="empty-box">
+    <img style="width:90px" src="logoJSF.png" alt="JSF Logo">
+  </div>
+<div class="empty-box">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg" alt="JEE Logo">
+  <div class="box-text-jEE">JEE</div>
+</div>
+
+
+</div>
+<h4 class="sousTitreCompTech">Sécurité</h4>
+<div class="box-competencetech">
+
+  <div class="empty-box">
+    <img src="logoSpringSec.png" alt="Spring Security Logo">
+    <div class="box-text-springsec">Spring Security</div>
+  </div>
+    <div class="empty-box">
+    <img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/4/jwt-icon-138bxvrhijus263d2f2wur.png/jwt-icon-aqjx58uyj3lrxtborzgyg.png?_a=DATAiZAAZAA0" alt="JWT Logo">
+    <div class="box-text-JWT"><span class="j">J</span><span class="w">W</span><span class="t">T</span>
+</div>
+  </div>
+</div>
+<h4 class="sousTitreCompTech">Bases de Données</h4>
+<div class="box-competencetech">
+  <div class="empty-box">
+    <img style="width:90px" src="https://upload.wikimedia.org/wikipedia/fr/thumb/6/62/MySQL.svg/1280px-MySQL.svg.png" alt="MySQL Logo">
+  </div>
+  <div class="empty-box">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle Logo">
+  </div>
+  <div class="empty-box">
+    <img style="width:80px; height:80px" src="https://www.pngall.com/wp-content/uploads/13/Mongodb-PNG-Picture.png" alt="MongoDB Logo">
+  </div>
+  <div class="empty-box">
+    <img style="width:80px; height: 80px;" src="https://logo.svgcdn.com/logos/neo4j.png" alt="Neo4j Logo">
+  </div>
+</div>
+
+<h4  class="sousTitreCompTech">Outils de Déploiement / DevOps</h5>
+<div class="box-competencetech">
+  <div class="empty-box">
+    <img style="width:75px" src="logoDocker.png" alt="Docker Logo">
+    <div class="box-text-Docker">Docker</div>
+  </div>
+  <div class="empty-box">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Kubernetes_logo_without_workmark.svg" alt="Kubernetes Logo">
+    <div class="box-text-kub">Kubernetes</div>
+  </div>
+  <div class="empty-box">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Nginx_logo.svg" alt="NGINX Logo">
+  </div>
+  <div class="empty-box">
+    <img  style="width:80px"  src="logoJenkins.png" alt="Jenkins Logo">
+  </div>
+</div>
+</div>
+
+</section>
 
 <!-- EDUCATION -->
 <section id="education">
@@ -1112,22 +1215,19 @@ applications web et mobile</p>
 
 
 <!-- CONTACT -->
+<!-- CONTACT -->
 <section id="contact" style="min-height:100vh; padding:80px; text-align:center;">
-  <h2  data-i18n="contact" style="font-family:'Playfair Display', serif; font-size:42px;">
+  <h2 data-i18n="contact" style="font-family:'Playfair Display', serif; font-size:42px;">Contact</h2>
+  <p data-i18n="contactText" style="color:var(--text-muted); margin:15px 0 40px;">Envoyez-moi un message</p>
+  
+  <!--  ID présent sur le formulaire -->
+  <form action="https://formspree.io/f/mjgedezk" method="POST" class="contact-form" id="contact-form"  autocomplete="off">
+    <!--  Attributs name présents -->
+    <input type="text" name="name" data-i18n-placeholder="name" placeholder="Votre nom" required>
+    <input type="email" name="email" data-i18n-placeholder="email" placeholder="Votre email" required>
+    <textarea rows="5" name="message" data-i18n-placeholder="message" placeholder="Votre message" required></textarea>
     
-  </h2>
-
-  
-   <p data-i18n="contactText"style="color:var(--text-muted); margin:15px 0 40px;"></p>
-  
-
-  <form class="contact-form">
-<input type="text" data-i18n-placeholder="name" required>
-<input type="email" data-i18n-placeholder="email" required>
-<textarea rows="5" data-i18n-placeholder="message" required></textarea>
-
- <button type="submit" class="btn primary" data-i18n="send"></button>
-
+    <button type="submit" class="btn primary" data-i18n="send">Envoyer</button>
   </form>
 </section>
 <!-- FOOTER -->

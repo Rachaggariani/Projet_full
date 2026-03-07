@@ -385,6 +385,7 @@ body {
 }
 p[data-i18n="aboutText"] {
   text-align: justify;
+  text-indent: 1cm;
 }
 /*CSS Footer */
 /* FOOTER */
@@ -1836,6 +1837,7 @@ body, .drawer, nav a {
     height: 60px;
     transition: transform 0.3s;
   }
+  
   .empty-box img {
     width: 60px;
     height: 60px;
@@ -1852,6 +1854,7 @@ body, .drawer, nav a {
 .box-text-springsec,
 .box-text-Docker,
 .box-text-kub,
+.box-text-jasper,
 .box-text-JWT{
     position: absolute;
     bottom: -30px; /* caché en dehors */
@@ -1872,6 +1875,8 @@ body, .drawer, nav a {
 .box-text-springsec { color: #6DB33F; }
 .box-text-Docker { color: #2496ED; }
 .box-text-kub { color: #326CE5; }
+.box-text-jasper{ color: #1e8adc; }
+
 /* Coloration lettre par lettre */
 .box-text-JWT span.j { color: #79077d; } /* J */
 .box-text-JWT span.w { color: #638ed4; } /* W */
@@ -1917,6 +1922,7 @@ body, .drawer, nav a {
 .empty-box:hover .box-text-springsec,
 .empty-box:hover .box-text-Docker,
 .empty-box:hover .box-text-kub,
+.empty-box:hover .box-text-jasper,
 .empty-box:hover .box-text-JWT{
     bottom: 10px; /* glisse vers le haut */
     opacity: 1;   /* devient visible */
